@@ -1,0 +1,53 @@
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+}
+
+.card {
+  width: min(100%, 440px);
+  padding: 2.2rem 1.8rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
+  text-align: center;
+}
+
+.code {
+  margin: 1rem 0 0.2rem;
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  letter-spacing: 0.12em;
+}
+
+.card h1 {
+  margin-bottom: 0.55rem;
+  font-size: 1.55rem;
+}
+
+.text {
+  margin-bottom: 1.4rem;
+  color: var(--text-muted);
+  font-size: 0.93rem;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.62rem 1.05rem;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(180deg, var(--accent-hover), var(--accent));
+  color: var(--accent-contrast);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.link:hover {
+  color: var(--accent-contrast);
+  background: linear-gradient(180deg, #9bc5ff, var(--accent-hover));
+}

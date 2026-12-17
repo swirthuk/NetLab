@@ -1,0 +1,25 @@
+.alert {
+  padding: 0.72rem 0.9rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.error {
+  background: var(--danger-bg);
+  border-color: rgba(255, 107, 122, 0.34);
+  color: #ffc0c7;
+}
+
+.success {
+  background: var(--success-bg);
+  border-color: rgba(74, 213, 152, 0.34);
+  color: #a9f0d0;
+}
+
+.info {
+  background: var(--accent-soft);
+  border-color: rgba(92, 157, 255, 0.34);
+  color: #c0d8ff;
+}

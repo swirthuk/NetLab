@@ -1,0 +1,85 @@
+.page {
+  position: relative;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem 1.25rem;
+  overflow: hidden;
+}
+
+.backdrop {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(92, 157, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(92, 157, 255, 0.06) 1px, transparent 1px);
+  background-size: 46px 46px;
+  mask-image: radial-gradient(ellipse 70% 65% at 50% 42%, #000 20%, transparent 78%);
+  opacity: 0.8;
+}
+
+.card {
+  position: relative;
+  width: min(100%, 460px);
+  padding: 2rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background:
+    linear-gradient(160deg, rgba(32, 50, 90, 0.55), transparent 42%),
+    rgba(16, 27, 52, 0.94);
+  box-shadow: var(--shadow-card);
+  backdrop-filter: blur(12px);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.brandName {
+  font-size: 1.2rem;
+  font-weight: 750;
+  letter-spacing: 0.01em;
+}
+
+.tagline {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--text-faint);
+}
+
+.body {
+  margin-top: 1.8rem;
+}
+
+.title {
+  margin-bottom: 0.35rem;
+  font-size: 1.75rem;
+  line-height: 1.18;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  margin-bottom: 1.35rem;
+  color: var(--text-muted);
+  font-size: 0.94rem;
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 1.5rem 1.15rem;
+    border-radius: var(--radius-md);
+  }
+
+  .title {
+    font-size: 1.5rem;
+  }
+}
